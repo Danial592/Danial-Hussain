@@ -10,13 +10,13 @@
   document.head.insertAdjacentHTML('beforeend', `<style>
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .filters button{background:none;color:#f5f5f5;border:1px solid #242424;border-radius:99px;padding:8px 18px;font:600 12px Sora,sans-serif;cursor:pointer}
-.filters button[aria-pressed=true]{background:#a855f7;border-color:#a855f7}
+.filters button[aria-pressed=true]{background:#1e9bff;border-color:#1e9bff}
 .sites{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 18px;margin-bottom:64px}
 .site[hidden]{display:none}
 .frame{border:1px solid #242424;border-radius:10px;overflow:hidden;background:#161616;transition:.2s}
 .frame b{display:block;text-align:center;padding:5px;font:10px 'JetBrains Mono',monospace;color:#8a8a8a}
 .frame img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
-.site:hover .frame{border-color:#a855f7;box-shadow:0 0 40px #a855f733;translate:0 -4px}
+.site:hover .frame{border-color:#1e9bff;box-shadow:0 0 40px #1e9bff33;translate:0 -4px}
 .site small{display:block;margin-top:12px}.site strong{display:flex;justify-content:space-between}
 @media(max-width:1000px){.sites{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.sites{grid-template-columns:1fr}}

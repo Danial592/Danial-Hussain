@@ -44,10 +44,10 @@ function draw() {
     d.x += d.a * .5; d.y += d.b * .5;
     if (d.x < 0 || d.x > cv.width) d.a *= -1;
     if (d.y < 0 || d.y > cv.height) d.b *= -1;
-    x.fillStyle = '#a855f7'; x.fillRect(d.x, d.y, 2, 2);
+    x.fillStyle = '#1e9bff'; x.fillRect(d.x, d.y, 2, 2);
     dots.slice(i + 1).forEach(e => {
       const k = Math.hypot(d.x - e.x, d.y - e.y);
-      if (k < 130) { x.strokeStyle = `rgba(168,85,247,${(1 - k / 130) * .35})`; x.beginPath(); x.moveTo(d.x, d.y); x.lineTo(e.x, e.y); x.stroke(); }
+      if (k < 130) { x.strokeStyle = `rgba(30,155,255,${(1 - k / 130) * .35})`; x.beginPath(); x.moveTo(d.x, d.y); x.lineTo(e.x, e.y); x.stroke(); }
     });
   });
   if (!still) requestAnimationFrame(draw);
